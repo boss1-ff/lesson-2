@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Обо мне</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      text-align: center;
+      padding-top: 100px;
+    }
+
+    h1 {
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      font-size: 16px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #45a049;
+    }
+
+    .info {
+      margin-top: 30px;
+      background: white;
+      display: inline-block;
+      padding: 20px 40px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .name {
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    .age {
+      color: #555;
+      margin-bottom: 10px;
+    }
+
+    .city {
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Обо мне</h1>
+  <button class="btn">Показать информацию</button>
+
+  <div class="info">
+    <h2 class="name"></h2>
+    <p class="age"></p>
+    <strong class="city"></strong>
+  </div>
+
+  <script>
+    const nameEl = document.querySelector(".name");
+    const ageEl = document.querySelector(".age");
+    const cityEl = document.querySelector(".city");
+    const btn = document.querySelector(".btn");
+
+    btn.addEventListener("click", function() {
+      nameEl.textContent = "Жумакадыр";
+      ageEl.textContent = "15 лет";
+      cityEl.textContent = "Бишкек";
+    });
+  </script>
+
+</body>
+</html>
